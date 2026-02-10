@@ -21,8 +21,9 @@ while True :
               k = x/y
               print(f"Result of division = {k}")
         elif z == "^" or z == "5" :
-           print(f"Result of division = {x**y}")
+           print(f"Result of exponent = {x**y}")
         else :
            print("Invalid Operator⚠️")
     else :
+
        exit("Thanks For Running Calculator")
